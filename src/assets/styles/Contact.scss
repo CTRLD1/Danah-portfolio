@@ -50,12 +50,53 @@
     color: #0E0EEA;
   }
 
-  fieldset {
-    background-color: #FFFFFF;
+  .MuiOutlinedInput-root {
+    background-color: rgba(255, 255, 255, 0.04);
+
+    fieldset {
+      background-color: transparent;
+    }
+
+    &:not(.Mui-error) fieldset {
+      border-color: rgba(238, 238, 238, 0.25);
+    }
+
+    &:hover:not(.Mui-error) fieldset {
+      border-color: rgba(238, 238, 238, 0.55);
+    }
+
+    &.Mui-focused:not(.Mui-error) fieldset {
+      border-color: #0E0EEA;
+    }
+
+    &.Mui-error fieldset {
+      border-color: #f44336;
+    }
   }
 
-  .Mui-focused fieldset {
-    border-color: #0E0EEA !important;
+  .MuiInputBase-input {
+    color: #FFFFFF;
+
+    &::placeholder {
+      color: rgba(238, 238, 238, 0.5);
+      opacity: 1;
+    }
+  }
+
+  .MuiInputLabel-root {
+    color: rgba(238, 238, 238, 0.72);
+
+    &.Mui-focused:not(.Mui-error) {
+      color: #FFFFFF;
+    }
+
+    &.Mui-error {
+      color: #f44336;
+    }
+  }
+
+  .MuiFormHelperText-root.Mui-error {
+    color: #f44336;
   }
 }
 
@@ -69,28 +110,50 @@
     color: #FFFFFF;
   }
 
-  fieldset {
+  .MuiOutlinedInput-root {
     background-color: transparent;
+
+    &:not(.Mui-error) fieldset {
+      border-color: rgba(30, 30, 34, 0.25);
+    }
+
+    &:hover:not(.Mui-error) fieldset {
+      border-color: rgba(30, 30, 34, 0.6);
+    }
+
+    &.Mui-focused:not(.Mui-error) fieldset {
+      border-color: #0E0EEA;
+    }
+
+    &.Mui-error fieldset {
+      border-color: #d32f2f;
+    }
   }
-}
 
-label {
-  font-size: 1.2rem;
-}
+  .MuiInputBase-input {
+    color: #1E1E22;
 
-.dark-mode .contact-form label {
-  color: #1E1E22;
-  z-index: 1;
-}
+    &::placeholder {
+      color: rgba(30, 30, 34, 0.5);
+      opacity: 1;
+    }
+  }
 
-.dark-mode .contact-form label.MuiInputLabel-shrink {
-  color: #FFFFFF;
-}
+  .MuiInputLabel-root {
+    color: rgba(30, 30, 34, 0.7);
 
-.contact-form .MuiInputBase-input {
-  position: relative;
-  z-index: 1;
-  color: #1E1E22;
+    &.Mui-focused:not(.Mui-error) {
+      color: #0E0EEA;
+    }
+
+    &.Mui-error {
+      color: #d32f2f;
+    }
+  }
+
+  .MuiFormHelperText-root.Mui-error {
+    color: #d32f2f;
+  }
 }
 
 .form-flex {
