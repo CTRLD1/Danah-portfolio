@@ -222,7 +222,7 @@ export const certificates: Certificate[] = [
   {
     title: 'Software Engineering Bootcamp — Graduation',
     issuer: 'Saudi Digital Academy × General Assembly',
-    date: 'Nov 2025',
+    date: 'Dec 2025',
     image: graduation,
   },
   {
