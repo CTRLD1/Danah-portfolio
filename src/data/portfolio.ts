@@ -82,9 +82,9 @@ export const experience: TimelineItem[] = [
     title: 'Software Engineering Intern (Full-Stack)',
     org: 'JX Tech Studio',
     meta: 'Internship · Remote · Saudi Arabia',
-    date: 'Present',
+    date: 'Aug 2026 – Dec 2026',
     description:
-      'Contributing to real products in an agile team with daily standups, code reviews and Git-based workflows.',
+      'Contributed to real products in an agile team with daily standups, code reviews, Git-based workflows, and CI/CD pipelines with quality assurance tooling.',
     logo: jxLogo,
     highlights: [
       {
@@ -100,11 +100,25 @@ export const experience: TimelineItem[] = [
         heading: 'Bayanuk (بيانك) — AI Job Offer & Employment Contract Reviewer',
         points: [
           'Backend owner for a new MVP that uses AI to review job offers and employment contracts.',
-          'Designing and building the Laravel backend, including the API consumed by the React frontend.',
+          'Designed the database schema and built the Laravel backend and REST APIs from the ground up for the React frontend.',
+          'Implemented document processing with Arabic/English text extraction and integrated AI services with semantic search.',
         ],
       },
     ],
-    skills: ['React', 'TypeScript', 'Laravel', 'PHP', 'REST APIs', 'Authentication', 'Git', 'Agile'],
+    skills: [
+      'React',
+      'TypeScript',
+      'Laravel',
+      'PHP',
+      'REST APIs',
+      'Database Design',
+      'Authentication',
+      'AI Integration',
+      'Semantic Search',
+      'CI/CD',
+      'Git',
+      'Agile',
+    ],
   },
   {
     title: 'Cooperative Training (Intern)',
