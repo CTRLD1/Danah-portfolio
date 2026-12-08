@@ -19,6 +19,7 @@ import imsiuLogo from '../assets/images/logos/imsiu.png';
 import certSda from '../assets/images/certificates/danahalsubaie-sda.jpg';
 import certMckinsey from '../assets/images/certificates/mckinseyforward.jpg';
 import certTuwaiq from '../assets/images/certificates/tuwaiqsqlusingpython.jpg';
+import certJxTech from '../assets/images/certificates/jxtechstudio-internship.jpg';
 import graduation from '../assets/images/certificates/graduation.jpg';
 
 export const profile = {
@@ -197,6 +198,13 @@ export type Certificate = {
 };
 
 export const certificates: Certificate[] = [
+  {
+    title: 'Software Engineering Internship Program',
+    issuer: 'JX Tech Studio',
+    date: 'Dec 2026',
+    image: certJxTech,
+    url: '/certificates/jxtechstudio-internship.pdf',
+  },
   {
     title: 'Software Engineering Bootcamp — Graduation',
     issuer: 'Saudi Digital Academy × General Assembly',
