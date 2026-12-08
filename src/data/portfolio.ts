@@ -31,7 +31,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/danah-alsubaie2',
   resume: '/Danah-Alsubaie-Resume.pdf',
   summary:
-    'Full-stack Software Engineering Intern at JX Tech Studio, Computer Science graduate and Saudi Digital Academy × General Assembly bootcamp alumna. ' +
+    'Full-Stack Software Engineer, Computer Science graduate, and Saudi Digital Academy × General Assembly bootcamp alumna with hands-on internship experience at JX Tech Studio. ' +
     'I build responsive, user-focused web apps with React, Django REST Framework and Laravel, and I care about clean, maintainable code that solves real problems.',
 };
 
